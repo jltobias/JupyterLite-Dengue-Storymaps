@@ -1,0 +1,22 @@
+title: Reading the dengue outbreak record
+author: JupyterLite-Dengue-Storymaps contributors
+only_build_toc_files: true
+repository:
+  url: https://github.com/jltobias/JupyterLite-Dengue-Storymaps
+  branch: main
+  path_to_book: book
+execute:
+  execute_notebooks: "off"
+html:
+  use_repository_button: true
+  extra_footer: >-
+    Original teaching material is dedicated to the public domain under
+    <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.
+    <a href="https://github.com/jltobias/JupyterLite-Dengue-Storymaps/tree/main/book/_static/notices">Book interface credits</a>.
+    <a href="../">Return to the dengue StoryMap</a>.
+sphinx:
+  local_extensions:
+    outbreak_chapter: .
+  config:
+    html_show_copyright: false
+    html_static_path: ["_static"]

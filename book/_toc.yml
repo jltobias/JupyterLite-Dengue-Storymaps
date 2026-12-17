@@ -1,0 +1,6 @@
+format: jb-book
+root: index
+chapters:
+  - file: historical-record
+  - file: reading-evidence
+  - file: notebook-lab

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#073d40">
+  <meta name="description" content="Follow the history of dengue outbreaks through contemporary accounts, field investigations, and surveillance reports.">
+  <title>Dengue StoryMaps · A history of dengue outbreaks</title>
+  <link rel="stylesheet" href="assets/story.css">
+  <script src="assets/story.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#timeline">Skip to the timeline</a>
+  <header class="masthead">
+    <div class="wrap mast-inner">
+      <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">◎</span> Dengue StoryMaps</a>
+      <nav aria-label="Atlas resources">
+        <a href="#timeline">Timeline</a><a href="book/">Jupyter Book</a><a href="lite/lab/index.html?path=Explore_Dengue_History.ipynb">Lab</a><a href="https://github.com/jltobias/JupyterLite-Dengue-Storymaps/blob/main/REFERENCES.md">References</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="atlas-title">
+      <div class="wrap hero-inner">
+        <h1 id="atlas-title">A history of<br><em>dengue outbreaks</em></h1>
+        <p>Follow the evidence from early accounts of fever to modern outbreak surveillance.</p>
+        <a class="hero-link" href="#timeline">Explore the timeline <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+    <section class="wrap timeline" id="timeline" aria-labelledby="timeline-title">
+      <div class="section-head">
+        <div><h2 id="timeline-title">Outbreak timeline</h2><p id="timeline-meta" class="muted">Select a dated stop to read its sources.</p></div>
+        <div class="paging">
+          <label class="visually-hidden" for="stops">Jump to an outbreak</label>
+          <select id="stops" disabled><option>Jump to a stop</option></select>
+          <button id="prev" aria-label="Previous outbreak" disabled>←</button>
+          <button id="next" aria-label="Next outbreak" disabled>→</button>
+        </div>
+      </div>
+      <nav id="rail" class="rail" aria-label="Outbreaks in chronological order"></nav>
+    </section>
+    <div class="wrap spread">
+      <article class="entry" aria-labelledby="entry-title">
+        <div class="entry-meta"><span id="entry-year"></span><span id="position"></span></div>
+        <h2 id="entry-title">Reading the outbreak record</h2>
+        <p id="entry-place" class="place"></p>
+        <p id="summary"></p>
+        <section class="evidence"><h3>What the evidence shows</h3><p id="evidence"></p></section>
+        <h3>Sources for this stop</h3><ul id="sources"></ul>
+        <a href="#timeline" id="permalink">Link to this stop <span aria-hidden="true">↗</span></a>
+      </article>
+      <div class="viewer">
+        <div class="tabs" role="tablist" aria-label="Explore the atlas">
+          <button role="tab" id="tab-maps" aria-selected="true" aria-controls="panel-maps" data-tab="maps">Maps</button>
+          <button role="tab" id="tab-videos" aria-selected="false" tabindex="-1" aria-controls="panel-videos" data-tab="videos">Videos</button>
+          <button role="tab" id="tab-images" aria-selected="false" tabindex="-1" aria-controls="panel-images" data-tab="images">Images</button>
+          <button role="tab" id="tab-charts" aria-selected="false" tabindex="-1" aria-controls="panel-charts" data-tab="charts">Data Visualizations</button>
+        </div>
+        <section role="tabpanel" id="panel-maps" aria-labelledby="tab-maps">
+          <iframe id="map" title="Interactive map of historical dengue outbreaks" src="about:blank"></iframe>
+          <a id="open-map" class="full-link" href="explorer/?view=map">Open full map <span aria-hidden="true">↗</span></a>
+        </section>
+        <section role="tabpanel" id="panel-videos" aria-labelledby="tab-videos" class="media" hidden>
+          <h2>Dengue on record</h2>
+          <p>These films give the timeline context through territory surveillance and the international response.</p>
+          <figure><video controls preload="metadata" playsinline width="960" height="540" aria-label="Three peaks in the dengue record, a silent chart film"><source src="assets/three-peaks.webm" type="video/webm"><a href="assets/three-peaks.webm">Download the chart film</a></video>
+          <figcaption><strong>Three peaks in the dengue record</strong> · Silent chart film, Dengue StoryMaps. <a href="https://www.cdc.gov/mmwr/volumes/70/rr/rr7006a1.htm#T1_down">Data from CDC ArboNET, Table 1</a>.</figcaption></figure>
+          <details><summary>Read the film transcript</summary><p>Across 2010–2020, Puerto Rico’s highest annual count was 10,911 reported cases in 2010. The U.S. Virgin Islands recorded 174 in 2013. American Samoa recorded 508 in 2017. Each chart uses its own scale. The counts come from the 2021 ArboNET publication and depend on illness being detected and reported.</p></details>
+          <h3>From the World Health Organization</h3>
+          <p><a href="https://www.who.int/podcasts/series/science-in-5/episode--115---dengue-fever">Science in 5, episode 115 ↗</a><br>27 March 2024 · Raman Velayudhan discusses dengue with Vismita Gupta-Smith. Includes a transcript.</p>
+          <p><a href="https://www.who.int/news-room/events/detail/2024/06/13/default-calendar/dengue--current-epidemiological-situation-and-response">The 2024 outbreak response ↗</a><br>13 June 2024 · WHO’s EPI-WIN panel compares the international picture with accounts from Brazil and Mauritius. Recordings in four languages.</p>
+        </section>
+        <section role="tabpanel" id="panel-images" aria-labelledby="tab-images" class="media" hidden>
+          <h2>From the image archive</h2>
+          <p>Two public-domain photographs document the mosquito and the history of mosquito control. Each caption identifies when the photograph was made.</p>
+          <figure><a href="assets/cdc-2599.jpg"><img loading="lazy" src="assets/cdc-2599.jpg" width="700" height="483" alt="A Miami mosquito-control worker using a handheld sprayer in 1965."></a>
+          <figcaption><strong>Miami, Florida · 1965</strong><br>A worker takes part in the city's <i>Aedes aegypti</i> eradication campaign. Credit and free source: CDC, <a href="https://wwwn.cdc.gov/phil/Details.aspx?pid=2599">Public Health Image Library 2599</a>.</figcaption></figure>
+          <figure><a href="assets/cdc-9261.jpg"><img loading="lazy" src="assets/cdc-9261.jpg" width="700" height="462" alt="Side view of a female Aedes aegypti mosquito with white leg markings resting on skin."></a>
+          <figcaption><strong>A female <i>Aedes aegypti</i> · 2006</strong><br>Photograph by James Gathany. Provided by CDC and Frank Hadley Collins, University of Notre Dame. <a href="https://wwwn.cdc.gov/phil/Details.aspx?pid=9261">Free CDC image, PHIL 9261</a>.</figcaption></figure>
+        </section>
+        <section role="tabpanel" id="panel-charts" aria-labelledby="tab-charts" hidden>
+          <iframe id="charts" title="Charts of dengue surveillance and the historical collection" src="about:blank"></iframe>
+          <a class="full-link" href="explorer/?view=charts">Open full data visualizations <span aria-hidden="true">↗</span></a>
+        </section>
+      </div>
+    </div>
+    <noscript><div class="wrap"><p>The interactive timeline uses JavaScript. <a href="book/historical-record.html">Read the historical record in the Jupyter Book.</a></p></div></noscript>
+    <p id="status" class="wrap" role="status"></p>
+  </main>
+  <footer><div class="wrap footer-inner"><div><strong>Dengue StoryMaps</strong><p>An open atlas of outbreak history.</p></div>
+    <nav aria-label="Project materials"><a href="book/">Read the book</a><a href="lite/lab/index.html?path=Explore_Dengue_History.ipynb">Open the notebook</a><a href="https://github.com/jltobias/JupyterLite-Dengue-Storymaps">Source &amp; credits</a><a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a></nav>
+  </div></footer>
+</body>
+</html>

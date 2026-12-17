@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#153942">
+  <title>Dengue outbreak atlas</title>
+  <link rel="stylesheet" href="atlas.css">
+  <script type="module" src="atlas.js"></script>
+</head>
+<body>
+  <header class="top"><a href="../">← Dengue storymap</a><span>Outbreak atlas</span></header>
+  <main>
+    <nav aria-label="Explorer views" id="views">
+      <a href="?view=map" data-view="map">2D map</a>
+      <a href="?view=relief" data-view="relief">3D map</a>
+      <a href="?view=globe" data-view="globe">Globe</a>
+      <a href="?view=charts" data-view="charts">Data visualizations</a>
+    </nav>
+    <p id="loading" role="status">Loading the historical stops…</p>
+    <noscript><p>Explore the <a href="../data/outbreaks.json">timeline dataset</a> or <a href="../book/">read the book</a>. The interactive atlas uses JavaScript.</p></noscript>
+    <section id="atlas" hidden>
+      <div class="intro"><div><h1 id="view-title"></h1><p id="description"></p></div></div>
+      <div class="layout">
+        <section class="visual">
+          <div id="map-panel">
+            <canvas id="map" role="img" aria-label="Map of historical dengue stops. Use the historical stop selector to explore the same records."></canvas>
+            <p id="overview-note" hidden></p>
+            <div class="toolbar" id="map-tools" aria-label="Map controls"></div>
+            <div class="map-footer"><div class="key"><i></i> Historical stop <i class="chosen"></i> Selected</div><small><a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a> · modern boundaries</small></div>
+          </div>
+          <div id="chart-panel" hidden>
+            <label class="chart-choose">Chart <select id="chart-choice"><option value="cases">Annual reported cases</option><option value="coverage">Coverage of the collection</option></select></label>
+            <div id="case-chart">
+              <div class="chart-heading"><h2>Reported dengue cases</h2><label>Territory <select id="territory"></select></label></div>
+              <p class="hint">Annual reports to ArboNET, 2010–2020. Each bar shows a count of reported cases. Infections that escaped surveillance are outside this series.</p>
+              <div id="annual-bars"></div>
+              <p id="case-scale" class="hint"></p>
+              <details><summary>View annual counts as a table</summary><table><caption id="table-title"></caption><thead><tr><th scope="col">Year</th><th scope="col">Reported cases</th></tr></thead><tbody id="case-table"></tbody></table></details>
+              <p class="credit"><a href="https://www.cdc.gov/mmwr/volumes/70/rr/rr7006a1.htm#T1_down">CDC ArboNET · Paz-Bailey et al. (2021), Table 1</a></p>
+            </div>
+            <div id="coverage" hidden>
+            <div class="chart-heading"><h2>Stops in the collection</h2><label>Group by <select id="group"><option value="period">50-year period</option><option value="region">Region</option></select></label></div>
+            <p class="hint">Select a bar to see its stops. Each stop counts once, by its start year or region.</p>
+            <div id="bars"></div>
+            <h3 id="subset-title"></h3>
+            <div id="subset"></div>
+            </div>
+          </div>
+        </section>
+        <aside id="record">
+          <label for="stops">Historical stop</label>
+          <select id="stops"></select>
+          <div id="detail" aria-live="polite" aria-atomic="true">
+            <div class="dateline"><span id="period"></span><span id="place"></span></div>
+            <h2 id="stop-title"></h2>
+            <p id="summary"></p>
+            <p id="evidence"></p>
+            <ul id="sources" aria-label="Sources for this stop"></ul>
+          </div>
+          <div class="step-buttons"><button id="prev">← Previous</button><button id="next">Next →</button></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

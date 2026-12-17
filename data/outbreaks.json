@@ -1,0 +1,407 @@
+[
+  {
+    "id": "batavia-1779",
+    "year": 1779,
+    "endYear": 1779,
+    "period": "1779",
+    "title": "A fever with a disputed name",
+    "location": "Batavia (Jakarta), Indonesia",
+    "region": "Asia",
+    "lat": -6.2,
+    "lon": 106.8,
+    "summary": "In Batavia, physician David Bylon described a fever marked by joint pain. Generations of writers counted the episode among the earliest dengue outbreaks. A close reading by historian of arboviruses Goro Kuno found the description highly compatible with chikungunya.",
+    "evidence": "Disputed attribution. The account documents an outbreak, but symptoms alone cannot establish which virus caused it.",
+    "sources": [
+      {
+        "id": "kuno-2015",
+        "label": "Kuno (2015)",
+        "url": "https://doi.org/10.1371/journal.pntd.0004101"
+      },
+      {
+        "id": "gubler-1998",
+        "label": "Gubler (1998)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC88892/"
+      },
+      {
+        "id": "bonifay-2025",
+        "label": "Bonifay et al. (2025)",
+        "url": "https://doi.org/10.1371/journal.pntd.0013551"
+      }
+    ]
+  },
+  {
+    "id": "philadelphia-1780",
+    "year": 1780,
+    "endYear": 1780,
+    "period": "1780",
+    "title": "What did “break-bone” fever mean?",
+    "location": "Philadelphia, United States",
+    "region": "North America",
+    "lat": 40,
+    "lon": -75.2,
+    "summary": "Benjamin Rush treated Philadelphians during a summer and autumn fever epidemic. Patients spoke of such pain that the illness earned the name “break-bone.” Rush wrote of a bilious remitting fever. Later scholars read his account and his record of house calls as evidence of dengue.",
+    "evidence": "Retrospective interpretation. Rush observed the illness firsthand. The proposed dengue diagnosis relies on its clinical and historical setting.",
+    "sources": [
+      {
+        "id": "rush-1805",
+        "label": "Rush (1805 edition)",
+        "url": "https://www.gutenberg.org/files/58859/58859-h/58859-h.htm#Page_115"
+      },
+      {
+        "id": "packard-2016",
+        "label": "Packard (2016)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4948936/"
+      },
+      {
+        "id": "bonifay-2025",
+        "label": "Bonifay et al. (2025)",
+        "url": "https://doi.org/10.1371/journal.pntd.0013551"
+      }
+    ]
+  },
+  {
+    "id": "queensland-1897",
+    "year": 1897,
+    "endYear": 1897,
+    "period": "1897",
+    "title": "Death records in a Queensland mining town",
+    "location": "Charters Towers, Australia",
+    "region": "Oceania",
+    "lat": -20.1,
+    "lon": 146.3,
+    "summary": "During a North Queensland epidemic, physicians described bleeding and fatal illness. More than a century later, researchers examined Charters Towers death certificates from 1897 and found young children among those whose deaths were attributed to dengue.",
+    "evidence": "Archival clinical evidence. Certificates and physicians’ accounts preserve the diagnoses used in 1897, before virus-specific tests.",
+    "sources": [
+      {
+        "id": "aaskov-2024",
+        "label": "Aaskov & Shanks (2024)",
+        "url": "https://doi.org/10.1111/imj.16307"
+      },
+      {
+        "id": "kuno-2009",
+        "label": "Kuno (2009)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2668235/"
+      }
+    ]
+  },
+  {
+    "id": "athens-1927",
+    "year": 1927,
+    "endYear": 1928,
+    "period": "1927–1928",
+    "title": "Two summers of fever in Athens",
+    "location": "Athens and Piraeus, Greece",
+    "region": "Europe",
+    "lat": 38,
+    "lon": 23.7,
+    "summary": "Newspaper accounts trace two waves of illness and the disruption of daily life in the Athens area. Decades later, researchers tested residents’ blood for antibodies. Two studies reached different conclusions about whether dengue type 2 had circulated during the epidemic.",
+    "evidence": "Dengue is supported by retrospective antibody studies. The timing of exposure to each virus type remains disputed.",
+    "sources": [
+      {
+        "id": "louis-2012",
+        "label": "Louis (2012)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3310089/"
+      },
+      {
+        "id": "halstead-1980",
+        "label": "Halstead & Papaevangelou (1980)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/6996504/"
+      },
+      {
+        "id": "rosen-1986",
+        "label": "Rosen (1986)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3518510/"
+      }
+    ]
+  },
+  {
+    "id": "japan-1942",
+    "year": 1942,
+    "endYear": 1945,
+    "period": "1942–1945",
+    "title": "Dengue in wartime port cities",
+    "location": "Nagasaki and western Japan",
+    "region": "Asia",
+    "lat": 32.8,
+    "lon": 129.9,
+    "summary": "An outbreak was recorded in Nagasaki in July 1942. Other western Japanese cities, including Kobe and Osaka, experienced epidemics during the war. Researchers identified dengue type 1 in patients from Nagasaki, giving these wartime accounts a laboratory anchor.",
+    "evidence": "Laboratory evidence from Nagasaki identifies the virus there. The marker represents one city in a series of outbreaks.",
+    "sources": [
+      {
+        "id": "hotta-1953",
+        "label": "Hotta (1953)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/13053605/"
+      },
+      {
+        "id": "niid-2000",
+        "label": "Japan NIID (2000)",
+        "url": "https://idsc.niid.go.jp/iasr/21/244/tpc244.html"
+      }
+    ]
+  },
+  {
+    "id": "manila-1953",
+    "year": 1953,
+    "endYear": 1954,
+    "period": "1953–1954",
+    "title": "Recognizing severe illness in children",
+    "location": "Manila, Philippines",
+    "region": "Asia",
+    "lat": 14.6,
+    "lon": 121,
+    "summary": "Children in Manila developed fever, bleeding and sometimes shock. The 1953–54 episode became an early reference point for what physicians called dengue haemorrhagic fever. Investigations in the Philippines and Thailand subsequently linked dengue viruses to severe illness in children.",
+    "evidence": "Clinical description followed by laboratory investigation. Recognition in Manila does not date the first historical occurrence of severe dengue.",
+    "sources": [
+      {
+        "id": "gubler-1998",
+        "label": "Gubler (1998)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC88892/"
+      },
+      {
+        "id": "hammon-1960",
+        "label": "Hammon et al. (1960)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14399343/"
+      },
+      {
+        "id": "kuno-2009",
+        "label": "Kuno (2009)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2668235/"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-1958",
+    "year": 1958,
+    "endYear": 1958,
+    "period": "1958",
+    "title": "Bangkok hospitals record a new epidemic",
+    "location": "Bangkok, Thailand",
+    "region": "Asia",
+    "lat": 13.8,
+    "lon": 100.5,
+    "summary": "In 1958 a large outbreak of haemorrhagic fever brought children to Bangkok hospitals. Thailand’s later review of admissions placed that year at the start of a series of epidemics. The city’s hospital records gave public health officials a way to follow serious illness over time.",
+    "evidence": "Hospital-based reporting favoured severe cases. Investigators also identified other causes of fever among the patients studied in the region.",
+    "sources": [
+      {
+        "id": "jatanasen-1966",
+        "label": "Jatanasen (1966)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2476201/"
+      },
+      {
+        "id": "hammon-1960",
+        "label": "Hammon et al. (1960)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14399343/"
+      }
+    ]
+  },
+  {
+    "id": "cuba-1981",
+    "year": 1981,
+    "endYear": 1981,
+    "period": "1981",
+    "title": "Severe dengue in the Caribbean",
+    "location": "Cuba",
+    "region": "North America",
+    "lat": 21.6,
+    "lon": -79.9,
+    "summary": "Cuban clinicians and health authorities documented a national epidemic with more than 344,000 reported illnesses and 158 deaths. The investigation brought dengue haemorrhagic fever to the attention of public health officials across the Americas.",
+    "evidence": "National outbreak reports included illnesses of differing severity. The marker represents Cuba as a whole.",
+    "sources": [
+      {
+        "id": "kouri-1989",
+        "label": "Kouri et al. (1989)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2491263/"
+      },
+      {
+        "id": "guzman-2012",
+        "label": "Guzmán Tirado (2012)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23444620/"
+      }
+    ]
+  },
+  {
+    "id": "rio-1986",
+    "year": 1986,
+    "endYear": 1986,
+    "period": "1986",
+    "title": "An outbreak reaches Rio de Janeiro",
+    "location": "Nova Iguaçu, Brazil",
+    "region": "South America",
+    "lat": -22.8,
+    "lon": -43.5,
+    "summary": "Investigators identified dengue type 1 in residents of Nova Iguaçu. By May the outbreak had reached the neighbouring city of Rio de Janeiro. Comparing patients’ samples helped researchers distinguish recent infections from illnesses with similar symptoms.",
+    "evidence": "Contemporary outbreak investigation. Confirmation applied to sampled patients. Nova Iguaçu marks the locality described in the initial report.",
+    "sources": [
+      {
+        "id": "schatzmayr-1986",
+        "label": "Schatzmayr et al. (1986)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/3587006/"
+      },
+      {
+        "id": "nogueira-1988",
+        "label": "Nogueira et al. (1988)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/2593823/"
+      }
+    ]
+  },
+  {
+    "id": "delhi-1996",
+    "year": 1996,
+    "endYear": 1996,
+    "period": "1996",
+    "title": "A hospital record of Delhi’s epidemic",
+    "location": "Delhi, India",
+    "region": "Asia",
+    "lat": 28.6,
+    "lon": 77.2,
+    "summary": "An epidemic began in September in Delhi and nearby areas, peaked in October and November, and lasted into December. At Lok Nayak Hospital, researchers reviewed the records of 515 adult patients. A separate investigation confirmed dengue type 2 in the outbreak.",
+    "evidence": "The 515 adults formed a hospital cohort. Their experience describes admitted patients and cannot estimate the risk for all Delhi residents.",
+    "sources": [
+      {
+        "id": "anuradha-1998",
+        "label": "Anuradha et al. (1998)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10437946/"
+      },
+      {
+        "id": "dar-1999",
+        "label": "Dar et al. (1999)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2627747/"
+      }
+    ]
+  },
+  {
+    "id": "cabo-verde-2009",
+    "year": 2009,
+    "endYear": 2009,
+    "period": "2009",
+    "title": "Four islands report an unfamiliar fever",
+    "location": "Santiago and neighbouring islands, Cabo Verde",
+    "region": "Africa",
+    "lat": 15.1,
+    "lon": -23.6,
+    "summary": "In October, Cabo Verde’s health ministry reported 3,367 suspected illnesses on Brava, Fogo, Maio and Santiago. Tests of the first samples identified dengue type 3. WHO described this as the country’s first reported dengue epidemic.",
+    "evidence": "The count is an interim total of suspected illnesses through 28 October. A first recorded epidemic leaves earlier transmission an open question.",
+    "sources": [
+      {
+        "id": "who-2009",
+        "label": "WHO (30 Oct 2009)",
+        "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2009_10_30a-en"
+      },
+      {
+        "id": "amarasinghe-2011",
+        "label": "Amarasinghe et al. (2011)",
+        "url": "https://wwwnc.cdc.gov/eid/article/17/8/10-1515_article"
+      }
+    ]
+  },
+  {
+    "id": "madeira-2012",
+    "year": 2012,
+    "endYear": 2012,
+    "period": "2012",
+    "title": "Locally acquired dengue on Madeira",
+    "location": "Madeira, Portugal",
+    "region": "Europe",
+    "lat": 32.7,
+    "lon": -16.9,
+    "summary": "Two locally acquired dengue infections were identified on 3 October. By 25 November the outbreak team reported 1,891 cases on Madeira, documenting sustained transmission on the Atlantic island.",
+    "evidence": "Interim surveillance report. The November figure covers detected cases up to that date, and the stop follows the outbreak’s 2012 phase.",
+    "sources": [
+      {
+        "id": "sousa-2012",
+        "label": "Sousa et al. (2012)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23231893/"
+      }
+    ]
+  },
+  {
+    "id": "honiara-2013",
+    "year": 2013,
+    "endYear": 2013,
+    "period": "2013",
+    "title": "The view from Honiara",
+    "location": "Honiara, Solomon Islands",
+    "region": "Oceania",
+    "lat": -9.4,
+    "lon": 160,
+    "summary": "A cluster of fever patients in Honiara prompted an investigation in January. As reporting expanded to the provinces, clinicians counted 5,254 suspected cases nationwide from 3 January through 15 May. Honiara accounted for 86 percent of the reported cases.",
+    "evidence": "Investigators confirmed dengue type 3 in a subset. The national count uses a suspected-case definition and reflects changing surveillance coverage.",
+    "sources": [
+      {
+        "id": "nogareda-2013",
+        "label": "Nogareda et al. (2013)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3853998/"
+      }
+    ]
+  },
+  {
+    "id": "bangladesh-2023",
+    "year": 2023,
+    "endYear": 2023,
+    "period": "2023",
+    "title": "Following dengue beyond Dhaka",
+    "location": "Dhaka and all eight divisions, Bangladesh",
+    "region": "Asia",
+    "lat": 23.8,
+    "lon": 90.4,
+    "summary": "Cases rose first in Dhaka division and then in all eight divisions. A year-end analysis of national health records counted 321,179 reported cases and 1,705 deaths. September had the highest monthly case count.",
+    "evidence": "National surveillance totals for January–December 2023. The Dhaka marker helps locate the account. The figures cover the whole country.",
+    "sources": [
+      {
+        "id": "who-bangladesh-2023",
+        "label": "WHO (11 Aug 2023)",
+        "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON481"
+      },
+      {
+        "id": "hossain-2025",
+        "label": "Hossain et al. (2025)",
+        "url": "https://doi.org/10.1002/hsr2.70852"
+      }
+    ]
+  },
+  {
+    "id": "burkina-faso-2023",
+    "year": 2023,
+    "endYear": 2023,
+    "period": "2023",
+    "title": "Counting an epidemic in Burkina Faso",
+    "location": "Ouagadougou and national surveillance, Burkina Faso",
+    "region": "Africa",
+    "lat": 12.4,
+    "lon": -1.5,
+    "summary": "By 18 December, Burkina Faso had reported 146,878 suspected dengue cases to WHO. Of these, 68,346 met the report’s probable-case definition after a positive rapid test. In Ouagadougou, hospital records separately documented patients with confirmed dengue.",
+    "evidence": "Suspected cases include the probable cases within them. The national totals and the hospital study use different populations.",
+    "sources": [
+      {
+        "id": "who-burkina-2023",
+        "label": "WHO (21 Dec 2023)",
+        "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON498"
+      },
+      {
+        "id": "lompo-2026",
+        "label": "Lompo et al. (2026)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42182930/"
+      }
+    ]
+  },
+  {
+    "id": "world-2024",
+    "year": 2024,
+    "endYear": 2024,
+    "period": "2024",
+    "title": "A record year in global surveillance",
+    "location": "Worldwide",
+    "region": "Global",
+    "lat": null,
+    "lon": null,
+    "summary": "WHO compiled 14,434,584 reported cases and 11,201 deaths for 2024 across six regions. The Americas accounted for more than 90 percent of reported cases. The annual report classified 7,718,585 of the reported cases as laboratory-confirmed.",
+    "evidence": "Global surveillance snapshot published in December 2025. Countries differ in access to testing and reporting. The total measures reported cases across many outbreaks.",
+    "sources": [
+      {
+        "id": "who-global-2024",
+        "label": "WHO (2024 annual figures)",
+        "url": "https://www.who.int/publications/i/item/who-wer10052-665-678"
+      }
+    ]
+  }
+]
